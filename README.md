@@ -2,9 +2,10 @@
 
 <div align="center">
 
-### Building practical software around AI agents, retrieval, and browser-native systems
+### Software stripped to the part that actually does the work.
 
 [![Website](https://img.shields.io/badge/Website-wecanuseai.com-0EA5E9?style=flat-square)](https://wecanuseai.com)
+[![Notes](https://img.shields.io/badge/Notes-log.wecanuseai.com-334155?style=flat-square)](https://log.wecanuseai.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-melbinjpaulose-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/melbinjpaulose)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:melbinjpaulose@gmail.com)
 
@@ -14,7 +15,7 @@
 
 ### [Rigout](https://github.com/melbinjp/rigout)
 
-A released-beta Python package that lets authorized AI agents interact with a computer, VM, or container through MCP.
+A Python package on [PyPI](https://pypi.org/project/rigout/) that lets authorized agents interact with a computer, VM, or container through MCP.
 
 **Includes:** command and file operations, persistent terminals, Docker controls, system inspection, tunneled access, lifecycle management, authentication, and activity logging.
 
@@ -24,7 +25,7 @@ A released-beta Python package that lets authorized AI agents interact with a co
 
 ### [docproof](https://github.com/melbinjp/docproof)
 
-A deterministic checker that proves a project's documentation against the project itself. No model, no network, so the same repository always gets the same verdict.
+A static checker that proves a project's documentation against the project itself. No model, no network, so the same repository always gets the same verdict.
 
 **Includes:** three verdicts on every claim (holds, broken, or skipped out loud), checks for documented paths, CLI flags, version claims and imported symbols, a GitHub Action, and a reporting mode for projects that already have drift.
 
@@ -36,9 +37,9 @@ Findings from it have been merged upstream by the maintainers of [prettier](http
 
 ### [CiteRAG](https://github.com/melbinjp/citerag)
 
-A hackathon project evolved from [DocQA](https://github.com/melbinjp/DocQA), built for question answering over PDFs with retrievable page-level sources.
+A document question-answering system evolved from [DocQA](https://github.com/melbinjp/DocQA), built for retrieval over PDFs with exact page-level sources.
 
-**Includes:** PDF extraction, targeted OCR, deterministic chunking, dense and sparse retrieval, Qdrant, streaming responses, and a React interface.
+**Includes:** PDF extraction, targeted OCR, chunking, dense and sparse retrieval, Qdrant, streaming responses, and a React interface.
 
 `Python` `FastAPI` `React` `Qdrant` `BGE-M3` `Docker`
 
@@ -46,7 +47,7 @@ A hackathon project evolved from [DocQA](https://github.com/melbinjp/DocQA), bui
 
 ### [Mango Modem](https://github.com/melbinjp/audio_data_transfer)
 
-An experimental browser application that transfers files between devices through audible sound.
+A browser application that transfers files between devices through audible sound.
 
 **Includes:** 4-FSK modulation, binary framing, CRC32 validation, acknowledgements, retries, microphone reception, and file reassembly.
 
@@ -86,5 +87,5 @@ Documents:
 
 <div align="center">
 
-Available for contract work: **agent tooling, retrieval and document pipelines**, and the full-stack builds around them.
+Available for scoped engineering builds and remote roles: **[melbinjpaulose@gmail.com](mailto:melbinjpaulose@gmail.com)** · Notes at **[log.wecanuseai.com](https://log.wecanuseai.com)**
 </div>
